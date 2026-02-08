@@ -1,61 +1,88 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CGOneStepAheadTech | SaaS & Consulting</title>
+    <!-- Use Tailwind CDN for instant styling -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom gradient background similar to modern SaaS sites */
+        .hero-bg {
+            background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+        }
+    </style>
 </head>
-<body class="bg-gray-50 text-gray-900 font-sans">
+<body class="bg-white text-gray-900 font-sans">
 
-    <!-- Header/Nav -->
-    <header class="bg-white shadow-sm sticky top-0 z-50">
+    <!-- Header & Navigation -->
+    <header class="absolute top-0 left-0 right-0 z-50">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
             <div class="text-2xl font-bold text-blue-600">CGOneStepAheadTech</div>
-            <div class="space-x-6 hidden md:block">
-                <a href="#services" class="hover:text-blue-600">Services</a>
-                <a href="#saas" class="hover:text-blue-600">SaaS</a>
-                <a href="mailto:info@cgonestepaheadtech.com" class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">Contact Us</a>
+            <div class="space-x-8">
+                <a href="#services" class="hover:text-blue-600 font-medium">Consulting</a>
+                <a href="#saas" class="hover:text-blue-600 font-medium">SaaS Products</a>
+                <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition duration-300">Get Started</a>
             </div>
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="container mx-auto px-6 py-20 text-center">
-        <h1 class="text-5xl font-extrabold mb-6">Innovative SaaS & Strategic Tech Consulting</h1>
-        <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">Empowering Indian businesses with cutting-edge software solutions and expert digital transformation consulting.</p>
-        <div class="flex justify-center space-x-4">
-            <a href="#services" class="bg-blue-600 text-white px-8 py-3 rounded-md text-lg font-semibold hover:bg-blue-700">Explore Services</a>
-            <a href="#saas" class="border border-blue-600 text-blue-600 px-8 py-3 rounded-md text-lg font-semibold hover:bg-blue-50">Our SaaS Products</a>
+    <!-- Hero Section: Full Width & Centered -->
+    <section class="hero-bg pt-32 pb-24">
+        <div class="container mx-auto px-6 text-center">
+            <span class="inline-block bg-blue-200 text-blue-800 text-sm font-semibold px-4 py-1 rounded-full mb-4">
+                Pvt Ltd, Established in India
+            </span>
+            <h1 class="text-6xl font-extrabold mb-6 leading-tight">
+                AI-Powered <span class="text-blue-600">SaaS</span> & Strategic Consulting
+            </h1>
+            <p class="text-2xl text-gray-600 mb-10 max-w-3xl mx-auto">
+                We automate complex financial and operational workflows with proprietary AI, delivering efficiency at a fraction of traditional costs.
+            </p>
+            <a href="#contact" class="bg-gray-900 text-white px-10 py-4 rounded-xl text-lg font-semibold hover:bg-gray-800 transition duration-300 shadow-lg">
+                Book a Free Consultation →
+            </a>
         </div>
     </section>
 
     <!-- Services Section -->
-    <section id="services" class="bg-white py-20">
+    <section id="services" class="py-24">
         <div class="container mx-auto px-6">
-            <h2 class="text-3xl font-bold text-center mb-12">Expert Consulting</h2>
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="p-8 border rounded-xl hover:shadow-lg transition">
-                    <h3 class="text-xl font-bold mb-4">Digital Strategy</h3>
-                    <p class="text-gray-600">Customized roadmaps to scale your business using modern tech stacks.</p>
+            <h2 class="text-4xl font-bold text-center mb-16">Our <span class="text-blue-600">Core Services</span></h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-10 shadow-xl rounded-2xl border border-gray-100 bg-white transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-bold mb-4">Digital Transformation</h3>
+                    <p class="text-gray-600">Seamlessly integrate modern tech stacks into your existing infrastructure to drive growth.</p>
                 </div>
-                <div class="p-8 border rounded-xl hover:shadow-lg transition">
-                    <h3 class="text-xl font-bold mb-4">Cloud Solutions</h3>
-                    <p class="text-gray-600">Seamless migration and management of cloud infrastructure.</p>
+                <div class="p-10 shadow-xl rounded-2xl border border-gray-100 bg-white transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-bold mb-4">Cloud & DevOps</h3>
+                    <p class="text-gray-600">Optimize your cloud spend and improve deployment speeds with expert DevOps practices.</p>
                 </div>
-                <div class="p-8 border rounded-xl hover:shadow-lg transition">
-                    <h3 class="text-xl font-bold mb-4">IT Optimization</h3>
-                    <p class="text-gray-600">Audit and streamline your existing tech to reduce overhead.</p>
+                <div class="p-10 shadow-xl rounded-2xl border border-gray-100 bg-white transform hover:scale-105 transition duration-300">
+                    <h3 class="text-2xl font-bold mb-4">Custom SaaS Dev</h3>
+                    <p class="text-gray-600">Build bespoke software solutions tailored specifically to your industry needs.</p>
                 </div>
             </div>
         </div>
     </section>
+    
+    <!-- Call to Action / Contact Section -->
+    <section id="contact" class="py-24 bg-blue-600">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Ready to take the next step?</h2>
+            <p class="text-blue-100 mb-10 max-w-xl mx-auto">We are an Indian company focused on global standards of excellence. Let’s build something great.</p>
+            <a href="mailto:info@cgonestepaheadtech.com" class="bg-white text-blue-600 px-10 py-4 rounded-xl text-lg font-semibold hover:bg-gray-100 transition duration-300 shadow-xl">
+                Email Us Today
+            </a>
+        </div>
+    </section>
+
 
     <!-- Footer -->
     <footer class="bg-gray-900 text-white py-12">
         <div class="container mx-auto px-6 text-center">
-            <p class="mb-4">© 2026 CGOneStepAheadTech Pvt Ltd. Established and Located in India.</p>
-            <p class="text-gray-400 text-sm">Providing world-class SaaS and Consulting solutions.</p>
+            <p class="mb-4">© 2026 CGOneStepAheadTech Pvt Ltd. All rights reserved.</p>
+            <p class="text-gray-500 text-sm">Located and established in India.</p>
         </div>
     </footer>
 
